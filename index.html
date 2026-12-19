@@ -136,6 +136,7 @@ nav .links a:hover{opacity:1;color:var(--sky)}
 <style>
 .edu{display:grid;gap:18px}
 .edu .card{align-content:start}
+.deg{color:var(--soft);font-weight:500}
 .course{grid-column:1/-1;margin-top:14px;font-size:14.5px;color:var(--soft);font-weight:600}
 .sub{font-size:clamp(22px,2.6vw,28px);margin:56px 0 8px}
 </style>
@@ -208,8 +209,8 @@ const links=l=>(l||[]).map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="no
 const chips=l=>(l||[]).map(t=>`<span>${esc(t)}</span>`).join('');
 
 const education=[
- {t:"University of California San Diego (UCSD)",org:"MS in Electrical and Computer Engineering (Machine Learning & Data Science) · San Diego, CA",when:"Sep 2025 – Mar 2027",courses:["Statistical Natural Language Processing","Deep Generative Models","Machine Learning for Physical Applications","Database System Implementation","Programming for Data Analysis","Probability & Statistics for Data Science","Linear Algebra and Applications"]},
- {t:"National Taiwan University (NTU)",org:"BA in Economics · Taipei, Taiwan",when:"Sep 2018 – Jun 2023",courses:["Statistical Learning and Deep Learning","Data Structures and Algorithms","Algorithms","Operating Systems","Computer Networks","Web Programming","Big Data Applications and Theories","Discrete Mathematics","Probability"]}
+ {t:"University of California San Diego (UCSD)",org:"MS in Electrical and Computer Engineering (Machine Learning & Data Science)",loc:"San Diego, CA",when:"Sep 2025 – Mar 2027",courses:["Statistical Natural Language Processing","Deep Generative Models","Machine Learning for Physical Applications","Database System Implementation","Programming for Data Analysis","Probability & Statistics for Data Science","Linear Algebra and Applications"]},
+ {t:"National Taiwan University (NTU)",org:"BA in Economics",loc:"Taipei, Taiwan",when:"Sep 2018 – Jun 2023",courses:["Statistical Learning and Deep Learning","Data Structures and Algorithms","Algorithms","Operating Systems","Computer Networks","Web Programming","Big Data Applications and Theories","Discrete Mathematics","Probability"]}
 ];
 const research=[
  {t:"Multi-Image Reasoning for Vision-Language Models",org:"Graduate Researcher, SD Lab, UC San Diego",when:"Nov 2025 – Jun 2026",
@@ -252,7 +253,7 @@ const projects=[
 
 const card=x=>`<article class="card"><h3>${esc(x.t)}</h3><div class="when">${esc(x.when)}</div><div class="org">${esc(x.org)}</div><ul>${x.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="tags">${links(x.links)}${chips(x.tags)}</div></article>`;
 
-document.getElementById('edu-list').innerHTML=education.map(e=>`<article class="card"><h3>${esc(e.t)}</h3><div class="when">${esc(e.when)}</div><div class="org">${esc(e.org)}</div>${e.courses.length?`<div class="course">Relevant coursework</div><div class="tags" style="margin-top:8px">${chips(e.courses)}</div>`:''}</article>`).join('');
+document.getElementById('edu-list').innerHTML=education.map(e=>`<article class="card"><h3>${esc(e.t)}</h3><div class="when">${esc(e.when)}</div><div class="deg">${esc(e.org)}</div><div class="when">${esc(e.loc)}</div>${e.courses.length?`<div class="course">Relevant coursework</div><div class="tags" style="margin-top:8px">${chips(e.courses)}</div>`:''}</article>`).join('');
 document.getElementById('research-list').innerHTML=research.map(card).join('');
 document.getElementById('work-list').innerHTML=work.map(card).join('');
 document.getElementById('pub-list').innerHTML=pubs.map(p=>`<article class="pub"><div class="venue">${esc(p.v)}<small>${esc(p.y)}</small></div><div><h3>${esc(p.t)}</h3><div class="au">${p.au}</div>${p.note?`<div class="note">${esc(p.note)}</div>`:''}${p.links?`<div class="tags">${links(p.links)}</div>`:''}</div></article>`).join('');

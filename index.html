@@ -33,13 +33,14 @@ nav .links a:hover{opacity:1;color:var(--sky)}
 @media(max-width:640px){nav b{display:none}nav .wrap{height:52px}}
 </style>
 <nav><div class="wrap"><b>Karen Lu</b><div class="links">
-<a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<a href="#education">Education</a><a href="#experience">Work</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
 </div></div></nav>
 
 <style>
 .hero{background:var(--navy);color:#fff;padding:clamp(40px,6vw,80px) 0 clamp(48px,7vw,96px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
 .hero h1{font-size:clamp(40px,5.6vw,64px);font-weight:700}
+.hero h1{margin-bottom:22px}
 .hero .zh{font-family:"Red Hat Display";font-weight:500;color:var(--sky);font-size:clamp(18px,2vw,22px);margin:10px 0 22px}
 .hero p{color:#d4dcf0;max-width:60ch;margin:0 0 14px}
 .hero .role{font-weight:600;color:#fff}
@@ -49,20 +50,29 @@ nav .links a:hover{opacity:1;color:var(--sky)}
 .btn.main{background:var(--mag);border-color:var(--mag)}
 .btn.main:hover{background:#c40d52}
 .btn svg{width:18px;height:18px;fill:currentColor}
+.resumes{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15)}
+.resumes span{color:#9fb0d8;font-size:14.5px;margin-right:4px}
+.resumes a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:rgba(255,255,255,.08);text-decoration:none;font-weight:600;font-size:15px}
+.resumes a::after{content:"PDF";font-size:12px;font-weight:500;opacity:.65;margin-left:8px}
+.resumes a:hover{background:var(--mag)}
 .art{width:100%;height:auto;display:block}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:28px}.art{max-width:460px;margin:0 auto}}
 </style>
-<header class="hero" id="about"><div class="wrap">
+<header class="hero"><div class="wrap">
 <div>
 <h1>Chia-Wen (Karen) Lu</h1>
-<div class="zh">ML Engineer &amp; Researcher</div>
 <p class="role">MS student in Electrical and Computer Engineering (Machine Learning &amp; Data Science) at UC San Diego.</p>
 <p>I build machine learning systems that understand language, speech and images, and I care about getting them out of the notebook and into production. My research spans multi-image reasoning for vision-language models, speech-language models for pronunciation assessment, and weakly supervised and zero-shot NLP. Before grad school I was a backend engineer, and most recently I trained representation models on user behavior data as an AI Science Intern at Intuit.</p>
-<p>I'm looking for full-time AI Scientist, Machine Learning Engineer and Software Engineer roles starting after March 2027.</p>
+<p>I'm looking for full-time AI Scientist, Machine Learning Engineer, Data Scientist and Software Engineer roles starting after March 2027.</p>
 <div class="btns">
 <a class="btn main" href="mailto:karenlu0104@gmail.com"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.2V17h16V7.2l-8 5.3-8-5.3ZM5.6 7 12 11.2 18.4 7H5.6Z"/></svg>Email me</a>
 <a class="btn" href="https://github.com/chiawen0104" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>GitHub</a>
 <a class="btn" href="https://www.linkedin.com/in/chia-wen-karen-lu" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.75Z"/></svg>LinkedIn</a>
+</div>
+<div class="resumes"><span>Resume</span>
+<a href="assets/Chia-Wen_Lu_Resume_AIML.pdf" target="_blank" rel="noopener">AI / ML</a>
+<a href="assets/Chia-Wen_Lu_Resume_DS.pdf" target="_blank" rel="noopener">Data Science</a>
+<a href="assets/Chia-Wen_Lu_Resume_SWE.pdf" target="_blank" rel="noopener">Software Engineering</a>
 </div>
 </div>
 <svg class="art" viewBox="0 0 440 380" role="img" aria-label="Illustration: image panels and a speech waveform flowing into a model, which outputs text">
@@ -104,20 +114,9 @@ nav .links a:hover{opacity:1;color:var(--sky)}
 </svg>
 </div></header>
 
-<style>
-.facts{background:var(--panel);border-top:0;padding:28px 0}
-.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.facts div{display:flex;flex-direction:column}
-.facts strong{font-family:"Red Hat Display";font-size:clamp(22px,2.4vw,28px);color:var(--mag)}
-.facts span{color:var(--soft);font-size:14.5px}
-@media(max-width:720px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<section class="facts"><div class="wrap">
-<div><strong>UC San Diego</strong><span>MS ECE, ML &amp; Data Science, 2025–2027</span></div>
-<div><strong>National Taiwan U.</strong><span>BA Economics, Data Science Program, 2018–2023</span></div>
-<div><strong>3 papers</strong><span>LREC-COLING 2024, arXiv 2023, one under review</span></div>
-<div><strong>Intuit</strong><span>AI Science Intern, summer 2026</span></div>
-</div></section>
+
+
+
 
 <style>
 .list{display:grid;gap:18px}
@@ -134,11 +133,27 @@ nav .links a:hover{opacity:1;color:var(--sky)}
 .tags a:hover{background:var(--mag);color:#fff}
 @media(max-width:600px){.card{grid-template-columns:1fr}.card .when{text-align:left}}
 </style>
+<style>
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.edu .card{align-content:start}
+.course{grid-column:1/-1;margin-top:14px;font-size:14.5px;color:var(--soft);font-weight:600}
+.sub{font-size:clamp(22px,2.6vw,28px);margin:56px 0 8px}
+@media(max-width:820px){.edu{grid-template-columns:1fr}}
+</style>
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="edu" id="edu-list"></div>
+</div></section>
+<section id="experience"><div class="wrap">
+<h2>Work experience</h2>
+<div class="list" id="work-list"></div>
+</div></section>
 <section id="research"><div class="wrap">
 <h2>Research</h2>
 <div class="list" id="research-list"></div>
+<h3 class="sub" id="publications">Publications</h3>
+<div class="pubs" id="pub-list"></div>
 </div></section>
-
 <style>
 .pubs{display:grid;gap:16px;counter-reset:p}
 .pub{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
@@ -152,16 +167,6 @@ nav .links a:hover{opacity:1;color:var(--sky)}
 .pub .tags{margin-top:10px}
 @media(max-width:600px){.pub{grid-template-columns:1fr;gap:6px}}
 </style>
-<section id="publications"><div class="wrap">
-<h2>Publications</h2>
-<div class="pubs" id="pub-list"></div>
-</div></section>
-
-<section id="experience"><div class="wrap">
-<h2>Work experience</h2>
-<div class="list" id="work-list"></div>
-</div></section>
-
 <style>
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
 .proj{background:var(--panel);border-radius:16px;padding:24px;display:flex;flex-direction:column}
@@ -175,21 +180,10 @@ nav .links a:hover{opacity:1;color:var(--sky)}
 <div class="grid" id="proj-list"></div>
 </div></section>
 
-<style>
-.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.skills div{background:var(--panel);border-radius:16px;padding:22px}
-.skills h3{font-size:17px;margin-bottom:12px}
-.skills .tags{margin-top:0}
-@media(max-width:820px){.skills{grid-template-columns:1fr}}
-</style>
-<section id="skills"><div class="wrap">
-<h2>Skills</h2>
-<div class="skills" id="skill-list"></div>
-</div></section>
 
 <style>
 .contact{background:var(--navy);color:#fff;border-top:0}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact .wrap{display:block}
 .contact p{color:#d4dcf0;margin:0 0 6px}
 .contact .mail{font-family:"Red Hat Display";font-size:clamp(20px,2.6vw,28px);font-weight:700;color:#fff;text-decoration:none;border-bottom:2px solid var(--mag);overflow-wrap:anywhere}
 .cv{display:grid;gap:12px}
@@ -205,10 +199,6 @@ footer{background:var(--navy);color:#8f9cc0;font-size:14px;padding:0 0 28px}
 <p>Open to full-time roles starting after March 2027, and always happy to chat about research.</p>
 <p style="margin-top:18px"><a class="mail" href="mailto:karenlu0104@gmail.com">karenlu0104@gmail.com</a></p>
 </div>
-<div class="cv">
-<a href="assets/Chia-Wen_Lu_Resume_AIML.pdf" target="_blank" rel="noopener">Resume: AI / ML <span>PDF</span></a>
-<a href="assets/Chia-Wen_Lu_Resume_SWE.pdf" target="_blank" rel="noopener">Resume: Software Engineering <span>PDF</span></a>
-</div>
 </div></section>
 <footer><div class="wrap">&copy; <span id="yr">2026</span> Chia-Wen (Karen) Lu &middot; San Diego, CA</div></footer>
 
@@ -218,6 +208,10 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const links=l=>(l||[]).map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('');
 const chips=l=>(l||[]).map(t=>`<span>${esc(t)}</span>`).join('');
 
+const education=[
+ {t:"University of California San Diego (UCSD)",org:"MS in Electrical and Computer Engineering (Machine Learning & Data Science) · San Diego, CA",when:"Sep 2025 – Mar 2027",courses:[]},
+ {t:"National Taiwan University (NTU)",org:"BA in Economics · Taipei, Taiwan",when:"Sep 2018 – Jun 2023",courses:[]}
+];
 const research=[
  {t:"Multi-Image Reasoning for Vision-Language Models",org:"Graduate Researcher, SD Lab, UC San Diego",when:"Nov 2025 – Jun 2026",
   pts:["Developed a two-stage training framework to improve multi-image reasoning accuracy in VLMs, combining logic-driven Chain-of-Thought supervised fine-tuning with reinforcement learning.","Co-author of “Enforcing Multi-Image Dependency through Logic-Driven Dataset and Process-Level Rewards” (under review)."],
@@ -234,11 +228,11 @@ const research=[
 ];
 
 const pubs=[
- {v:"Under review",y:"2026",t:"Enforcing Multi-Image Dependency through Logic-Driven Dataset and Process-Level Rewards",au:"<b>Chia-Wen Lu</b> (co-author)"},
+ {v:"Under review",y:"2026",t:"Enforcing Multi-Image Dependency through Logic-Driven Dataset and Process-Level Rewards",au:"Margi Pandya, Xintong Li, <b>Chia-Wen Lu</b>, Shuyi Guan, Yuwei Zhang, Jingbo Shang"},
  {v:"LREC-COLING",y:"2024",t:"Automatic Construction of a Chinese Review Dataset for Aspect Sentiment Triplet Extraction via Iterative Weak Supervision",
-  au:"<b>Chia-Wen Lu</b>, Ching-Wen Yang, Wei-Yun Ma",links:[["Paper","https://aclanthology.org/2024.lrec-main.167/"],["PDF","https://aclanthology.org/2024.lrec-main.167.pdf"],["Code","https://github.com/chiawen0104/chn_review_aste"]]},
+  au:"<b>Chia-Wen Lu</b>, Ching-Wen Yang, Wei-Yun Ma",links:[["Paper","https://aclanthology.org/2024.lrec-main.167/"],["Code","https://github.com/chiawen0104/chn_review_aste"]]},
  {v:"arXiv",y:"2023",t:"WC-SBERT: Zero-Shot Text Classification via SBERT with Self-Training for Wikipedia Categories",
-  au:"Te-Yu Chi*, Yu-Meng Tang*, <b>Chia-Wen Lu</b>*, Qiu-Xia Zhang*, Jyh-Shing Roger Jang",note:"* Equal contribution",links:[["Paper","https://arxiv.org/abs/2307.15293"],["PDF","https://arxiv.org/pdf/2307.15293"]]}
+  au:"Te-Yu Chi*, Yu-Meng Tang*, <b>Chia-Wen Lu</b>*, Qiu-Xia Zhang*, Jyh-Shing Roger Jang",note:"* Equal contribution",links:[["Paper","https://arxiv.org/abs/2307.15293"]]}
 ];
 
 const work=[
@@ -256,19 +250,14 @@ const projects=[
  {k:"Computer Programming course project",t:"Cheating Battle",when:"2022",d:"A two-player 2D game in C++ with SDL, using object-oriented design for game logic and rendering.",tags:["C++","SDL","OOP"]}
 ];
 
-const skills=[
- ["Languages",["Python","C++","SQL","Go","JavaScript"]],
- ["AI / ML",["LLMs","VLMs","NLP","Transformers","BERT / SBERT","Embeddings","RAG","PyTorch","scikit-learn","vLLM","CUDA"]],
- ["Software &amp; infra",["FastAPI","Flask","Docker","AWS","GCP","Databricks","Jenkins","CI/CD","Linux","Git","MySQL","MongoDB"]]
-];
 
 const card=x=>`<article class="card"><h3>${esc(x.t)}</h3><div class="when">${esc(x.when)}</div><div class="org">${esc(x.org)}</div><ul>${x.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="tags">${links(x.links)}${chips(x.tags)}</div></article>`;
 
+document.getElementById('edu-list').innerHTML=education.map(e=>`<article class="card"><h3>${esc(e.t)}</h3><div class="when">${esc(e.when)}</div><div class="org">${esc(e.org)}</div>${e.courses.length?`<div class="course">Relevant coursework</div><div class="tags" style="margin-top:8px">${chips(e.courses)}</div>`:''}</article>`).join('');
 document.getElementById('research-list').innerHTML=research.map(card).join('');
 document.getElementById('work-list').innerHTML=work.map(card).join('');
 document.getElementById('pub-list').innerHTML=pubs.map(p=>`<article class="pub"><div class="venue">${esc(p.v)}<small>${esc(p.y)}</small></div><div><h3>${esc(p.t)}</h3><div class="au">${p.au}</div>${p.note?`<div class="note">${esc(p.note)}</div>`:''}${p.links?`<div class="tags">${links(p.links)}</div>`:''}</div></article>`).join('');
 document.getElementById('proj-list').innerHTML=projects.map(p=>`<article class="proj"><div class="k">${esc(p.k)} · ${esc(p.when)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${links(p.links)}${chips(p.tags)}</div></article>`).join('');
-document.getElementById('skill-list').innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><div class="tags">${chips(l)}</div></div>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>

@@ -236,10 +236,10 @@ const pubs=[
 ];
 
 const work=[
- {t:"AI Science Intern",org:"Intuit · Mountain View, CA",when:"Jun 2026 – Sep 2026",
+ {t:"AI Science Intern",org:"Intuit",loc:"Mountain View, CA",when:"Jun 2026 – Sep 2026",
   pts:["Developed a user-level session embedding model for QuickBooks clickstream data, training a BERT-inspired ClickEncoder with self-supervised Masked Event Prediction on 1.5M sessions from 620K users.","Built a FastAPI inference service that generates session embeddings for downstream recommendation and ML applications, using Databricks/SQL for data processing and AWS S3 for model storage.","Ran behavioral clustering and churn analysis across 110K companies, identifying high-churn cohorts."],
   tags:["PyTorch","Self-supervised learning","FastAPI","Databricks","AWS"]},
- {t:"Backend Software Engineer",org:"QSearch · Taipei, Taiwan",when:"May 2023 – Aug 2024",
+ {t:"Backend Software Engineer",org:"QSearch",loc:"Taipei, Taiwan",when:"May 2023 – Aug 2024",
   pts:["Owned backend development for a social media analytics platform, building REST APIs and MySQL integrations.","Built automated tests with Pytest and maintained CI/CD pipelines for services deployed on GCP with Docker.","Quantized and deployed open-source LLMs with llama.cpp for CPU inference, reducing reliance on external APIs."],
   tags:["Python","MySQL","Docker","GCP","llama.cpp"]}
 ];
@@ -254,7 +254,7 @@ const projects=[
 ];
 
 
-const card=x=>`<article class="card"><h3>${esc(x.t)}</h3><div class="when">${esc(x.when)}</div><div class="org">${esc(x.org)}</div><ul>${x.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="tags">${links(x.links)}${chips(x.tags)}</div></article>`;
+const card=x=>`<article class="card"><h3>${esc(x.t)}</h3><div class="when">${esc(x.when)}</div>${x.loc?`<div class="deg">${esc(x.org)}</div><div class="when">${esc(x.loc)}</div>`:`<div class="org">${esc(x.org)}</div>`}<ul>${x.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="tags">${links(x.links)}${chips(x.tags)}</div></article>`;
 
 document.getElementById('edu-list').innerHTML=education.map(e=>`<article class="card"><h3>${esc(e.t)}</h3><div class="when">${esc(e.when)}</div><div class="deg">${esc(e.org)}</div><div class="when">${esc(e.loc)}</div>${e.courses.length?`<div class="course">Relevant coursework</div><div class="tags" style="margin-top:8px">${chips(e.courses)}</div>`:''}</article>`).join('');
 document.getElementById('research-list').innerHTML=research.map(card).join('');
